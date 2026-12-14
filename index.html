@@ -229,6 +229,8 @@
   .project-card .period{font-family:var(--mono); font-size:0.75rem; color:var(--muted);}
   .project-card p{color:var(--muted);}
   .project-tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:auto;}
+  .proj-link{font-family:var(--mono); font-size:0.8rem; color:var(--mint); align-self:flex-start;}
+  .proj-link:hover{text-decoration:underline;}
 
   /* SKILLS */
   .skills-grid{display:grid; grid-template-columns:repeat(2, 1fr); gap:28px;}
@@ -318,9 +320,12 @@
           <div class="terminal-output" id="terminal-output" style="display:none;">
             <div><strong>Ritesh Tummala</strong></div>
             <div class="role">Full Stack Developer &middot; Computer Science Student, VIT-AP '28</div>
+            <div class="role">FOSSEE Semester Long Intern @ IIT Bombay (OpenModelica)</div>
             <div class="loc">Amaravati, Andhra Pradesh, India</div>
           </div>
           <div class="terminal-tags" id="terminal-tags" style="display:none;">
+            <span class="tag">TypeScript</span>
+            <span class="tag">React</span>
             <span class="tag">Python</span>
             <span class="tag">Java</span>
             <span class="tag">HTML/CSS</span>
@@ -349,13 +354,18 @@
       <div class="about-grid reveal">
         <div class="about-text">
           <p>I'm a Computer Science Engineering student at VIT-AP University with a strong interest in software development, web technologies, and practical problem-solving. I enjoy building applications that solve real, everyday problems rather than purely academic exercises.</p>
-          <p>My hands-on experience spans full-stack web development — HTML, CSS, JavaScript, Python, Java, and C — with comfort on both responsive front-end interfaces and scalable back-end logic. I've shipped projects like an affiliate marketing site called "Know Your Products" and a Weather API application, which sharpened my understanding of system design, database management, and API integration.</p>
-          <p>Beyond coding, I lead student organizations, mentor peers through bootcamps, and keep exploring emerging areas like quantum computing. My goal is to grow into a Software Engineer who builds technology that genuinely helps people.</p>
+          <p>I'm currently a FOSSEE Semester Long Intern at IIT Bombay on the OpenModelica team, where my three merged pull requests took FOSSEE's Chemical-Simulator-GUI to 100% test coverage.</p>
+          <p>My hands-on experience spans full-stack web development: React, TypeScript, JavaScript, Python, Java and SQL, on both responsive front ends and back-end logic. I built the official websites for V-TAPP 2026 and V-LaunchPad 2027 at VIT-AP, along with projects like "Know Your Products" and a PyQt desktop app for OpenModelica simulations.</p>
+          <p>Beyond coding, I lead Team Next Nexus, which reached Round 2 of Smart India Hackathon 2026, mentor peers through bootcamps, and keep exploring emerging areas like quantum computing. My goal is to grow into a Software Engineer who builds technology that genuinely helps people.</p>
         </div>
         <div class="stats">
           <div class="stat">
-            <div class="num">9.57</div>
+            <div class="num">9.49</div>
             <div class="label">CGPA &middot; B.Tech CSE, VIT-AP</div>
+          </div>
+          <div class="stat">
+            <div class="num">3 PRs</div>
+            <div class="label">Merged into FOSSEE, IIT Bombay</div>
           </div>
           <div class="stat">
             <div class="num">95.4%ile</div>
@@ -379,10 +389,26 @@
       <div class="commit-log reveal">
 
         <div class="commit">
+          <div class="commit-hash">#e47b0d</div>
+          <div class="commit-msg">FOSSEE Semester Long Intern</div>
+          <div class="commit-meta">FOSSEE, IIT Bombay (OpenModelica team) <span class="sep">&middot;</span> Oct 2026 – Present</div>
+          <div class="commit-desc">Contributing to <a href="https://github.com/FOSSEE/Chemical-Simulator-GUI" target="_blank" rel="noopener" style="color:var(--mint)">FOSSEE/Chemical-Simulator-GUI</a>. Three merged pull requests added tests for the dock widgets and remaining modules, bringing the whole project to 100% test coverage.</div>
+          <div class="commit-tags"><span class="pill">Python</span><span class="pill">PyQt</span><span class="pill">Testing</span><span class="pill">Open Source</span></div>
+        </div>
+
+        <div class="commit">
+          <div class="commit-hash">#5c20ea</div>
+          <div class="commit-msg">Core Website Developer</div>
+          <div class="commit-meta">VTAPP, VIT-AP</div>
+          <div class="commit-desc">Core member of the web team. Built the official V-TAPP 2026 website.</div>
+          <div class="commit-tags"><span class="pill">React</span><span class="pill">TypeScript</span></div>
+        </div>
+
+        <div class="commit">
           <div class="commit-hash">#a1f9c2</div>
           <div class="commit-msg">President</div>
           <div class="commit-meta">Team Next Nexus, VIT-AP <span class="sep">&middot;</span> May 2026 – Present <span class="sep">&middot;</span> Remote</div>
-          <div class="commit-desc">Leading the student technical club, setting direction for events, bootcamps, and member growth.</div>
+          <div class="commit-desc">Leading the student technical club, setting direction for events, bootcamps, and member growth. Led the team to Round 2 of Smart India Hackathon 2026.</div>
           <div class="commit-tags"><span class="pill">Team Management</span><span class="pill">Python</span></div>
         </div>
 
@@ -445,21 +471,43 @@
       <div class="project-grid reveal">
 
         <div class="project-card">
+          <h3>V-LaunchPad 2027 Website</h3>
+          <div class="period">VIT-AP University</div>
+          <p>The official website for V-LaunchPad 2027 (6th Edition), VIT-AP's national-level entrepreneurship and startup pitching summit, with a 3D launch scene, accessible motion and content kept in data files.</p>
+          <div class="project-tags">
+            <span class="pill">React 19</span><span class="pill">TypeScript</span><span class="pill">Vite</span><span class="pill">Tailwind</span><span class="pill">Three.js</span>
+          </div>
+          <a class="proj-link" href="https://github.com/riteshtummalawork/vlaunchpad-2027" target="_blank" rel="noopener">&#8599; view code</a>
+        </div>
+
+        <div class="project-card">
+          <h3>OpenModelica Simulation App</h3>
+          <div class="period">FOSSEE screening task</div>
+          <p>A desktop app that runs compiled OpenModelica simulations, checks start and stop times, and plots and exports the results, with no command line needed.</p>
+          <div class="project-tags">
+            <span class="pill">Python</span><span class="pill">PyQt6</span><span class="pill">OpenModelica</span>
+          </div>
+          <a class="proj-link" href="https://github.com/riteshtummalawork/OpenModelica-PyQt6-Simulation-App" target="_blank" rel="noopener">&#8599; view code</a>
+        </div>
+
+        <div class="project-card">
           <h3>Know Your Products</h3>
           <div class="period">Jun 2025 – Present</div>
           <p>An affiliate marketing website that helps users choose the right products through clear, honest insights, key features, and trusted recommendations.</p>
           <div class="project-tags">
             <span class="pill">HTML</span><span class="pill">JavaScript</span><span class="pill">CSS</span>
           </div>
+          <a class="proj-link" href="https://github.com/riteshtummalawork/knowyourproducts-site" target="_blank" rel="noopener">&#8599; view code</a>
         </div>
 
         <div class="project-card">
           <h3>Weather API App</h3>
           <div class="period">Feb 2024 – Apr 2024</div>
-          <p>A Python application that fetches and displays real-time weather data by integrating an external weather API.</p>
+          <p>A Python desktop app that shows real-time weather and a 5-day forecast from the OpenWeather API, with animated backgrounds.</p>
           <div class="project-tags">
-            <span class="pill">Python</span><span class="pill">PHP</span>
+            <span class="pill">Python</span><span class="pill">PyQt5</span><span class="pill">OpenWeather API</span>
           </div>
+          <a class="proj-link" href="https://github.com/riteshtummalawork/weather-api-app" target="_blank" rel="noopener">&#8599; view code</a>
         </div>
 
       </div>
@@ -475,13 +523,19 @@
         <div class="skill-group">
           <h4>Languages</h4>
           <div class="pill-row">
-            <span class="pill">Python</span><span class="pill">Java</span><span class="pill">C</span><span class="pill">JavaScript</span>
+            <span class="pill">Python</span><span class="pill">Java</span><span class="pill">C</span><span class="pill">JavaScript</span><span class="pill">TypeScript</span><span class="pill">SQL</span>
           </div>
         </div>
         <div class="skill-group">
           <h4>Web &amp; Backend</h4>
           <div class="pill-row">
             <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">PHP</span><span class="pill">MySQL</span><span class="pill">DBMS</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h4>Frameworks &amp; Tools</h4>
+          <div class="pill-row">
+            <span class="pill">React</span><span class="pill">Tailwind</span><span class="pill">Vite</span><span class="pill">Flask</span><span class="pill">PyQt</span><span class="pill">Supabase</span><span class="pill">Git</span>
           </div>
         </div>
         <div class="skill-group">
@@ -510,7 +564,7 @@
           <div class="edu-item">
             <h3>B.Tech, Computer Science</h3>
             <div class="period">VIT-AP University &middot; Sep 2024 – Aug 2028</div>
-            <p>CGPA: 9.57. Activities: coding, website building.</p>
+            <p>CGPA: 9.49. Activities: coding, website building.</p>
           </div>
           <div class="edu-item">
             <h3>Web Development Certification Course</h3>
@@ -562,18 +616,18 @@
       <div>
         <div class="eyebrow">06 / contact</div>
         <h2>Let's build something.</h2>
-        <p>Open to internships, project collaborations, and learning opportunities — feel free to reach out.</p>
+        <p>Open to SDE, full-stack and ML internships from January 2027, as well as project collaborations. Feel free to reach out.</p>
       </div>
       <div class="contact-links">
         <a href="mailto:riteshtummala@gmail.com">&#9993; riteshtummala@gmail.com</a>
         <a href="tel:+919963701827">&#9742; +91 99637 01827</a>
-        <a href="https://www.linkedin.com/in/riteshtummala-112764281" target="_blank" rel="noopener">&#8599; LinkedIn</a>
-        <a href="#" target="_blank" rel="noopener">&#8599; GitHub</a>
+        <a href="https://www.linkedin.com/in/ritesh-tummala-112764281/" target="_blank" rel="noopener">&#8599; LinkedIn</a>
+        <a href="https://github.com/riteshtummalawork" target="_blank" rel="noopener">&#8599; GitHub</a>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Ritesh Tummala</span>
-      <span>Built with HTML &amp; CSS</span>
+      <span>Built with HTML &amp; CSS &middot; Updated Dec 2026</span>
     </div>
   </div>
 </footer>
